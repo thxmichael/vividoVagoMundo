@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  background-color: #000;
+  font-family: "Noto Sans", sans-serif;
+}
+header {
+  margin-bottom: 20px;
+  height: 20px;
+  border-bottom: #fff solid 1px;
+}
+main {
+  margin-left: 30px;
+}
+
+h4 {
+  margin-bottom: 30px;
+}
+#haicais {
+  border: #fff solid 1px;
+  max-width: 420px;
+  padding: 10px;
+}
+
+p {
+  padding: 20px;
+}
+img {
+  width: 200px;
+}
+
+footer {
+  border-top: #fff solid 1px;
+  position: relative;
+  top: 400px;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
